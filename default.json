@@ -2,7 +2,9 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "flakeyard update rules for every repository and generated project",
   "timezone": "Etc/UTC",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "dependencyDashboardApproval": false,
   "semanticCommits": "enabled",
   "semanticCommitType": "chore",

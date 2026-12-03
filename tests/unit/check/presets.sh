@@ -165,7 +165,7 @@ while IFS='|' read -r name file filter message; do
   expect message "\"file\": \"${file}\""
   finish
 done <<'CASES'
-inherited, an invalid value|org-inherited-config.json|.requireConfig = "sometimes"|Invalid value `sometimes` for `requireConfig`
+inherited, an invalid value|org-inherited-config.json|.requireConfig = "sometimes"|Invalid requireConfig: requireConfig had a value
 default, an invalid option|default.json|.minimumReleaseAge = 3|Configuration Error
 internal, an invalid option|internal/action.json|.packageRules[0].semanticCommitType = 1|Configuration Error
 CASES
