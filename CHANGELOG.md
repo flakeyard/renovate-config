@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/flakeyard/renovate-config/compare/v0.3.1...v0.3.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* migrate dependencyDashboard option and switch nixpkgs to nixos-26.11 ([#139](https://github.com/flakeyard/renovate-config/issues/139)) ([5d84e83](https://github.com/flakeyard/renovate-config/commit/5d84e839c1e6c0e60575846f467403f8a5521786))
+
 ## [0.3.1](https://github.com/flakeyard/renovate-config/compare/v0.3.0...v0.3.1) (2026-11-18)
 
 
