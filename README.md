@@ -206,9 +206,11 @@ or `nix develop` gives the same shell.
   (`checks.text`), [atom-data-formats][atom-data-formats] lints the YAML, JSON
   and TOML files with yamllint, biome and taplo and `renovate.json` with
   check-jsonschema (`checks.data-formats`), nixfmt, shfmt, prettier and taplo
-  check the formatting through treefmt (`checks.treefmt`, `nix fmt`), and
+  check the formatting through treefmt (`checks.treefmt`, `nix fmt`),
   [atom-workflows][atom-workflows] lints the workflows with actionlint and
-  zizmor (`checks.workflows`).
+  zizmor (`checks.workflows`), and [atom-workspace][atom-workspace] checks that
+  no forbidden tool configuration files are committed
+  (`checks.workspace-tool-configs`, [FY-0044][fy-0044]).
 - `nix run .#check-lookup -- REF tests/lookup/*/` runs the lookup tests:
   Renovate looks up the updates of the files in `tests/lookup/<case>/fixture/`
   with the preset named in `preset`, read from the commit `REF` of this
@@ -268,6 +270,8 @@ are released:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0012-develop-in-container.md
 [fy-0042]:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0042-set-up-the-dev-container-with-one-command-and-keep-worktrees-inside-it.md
+[fy-0044]:
+  https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0044-forbid-tool-configs-in-atom-workspace.md
 [fy-0024]:
   https://github.com/flakeyard/decisions/blob/main/docs/adr/records/0024-versioning-and-support.md
 [fy-0030]:
